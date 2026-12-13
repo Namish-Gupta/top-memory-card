@@ -1,0 +1,28 @@
+.card {
+    background-color: rgba(230, 230, 230, 0.21);
+    min-width: 10rem;
+    border-radius: 1rem;
+}
+.cards-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    width: 80vw;
+    margin: 1rem auto;
+}
+img {
+    width: 8rem;
+}
+button {
+    border: none;
+}
+#reset {
+    border-radius: 1rem;
+    font-size: larger;
+    background-color: wheat;
+    color: brown;
+    padding: 1.5rem 3rem;
+    margin: auto;
+}

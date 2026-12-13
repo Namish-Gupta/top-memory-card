@@ -1,16 +1,59 @@
-# React + Vite
+# Memory Card Game
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A Pokémon-themed Memory Card game built with React and Vite as part of [The Odin Project](https://www.theodinproject.com/) React curriculum.
 
-Currently, two official plugins are available:
+Test your memory by clicking on each Pokémon card **only once**. After every click, the cards shuffle into a new order. Clicking the same Pokémon twice resets your current score!
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- **Dynamic API Data:** Fetches Pokémon names and sprites asynchronously from [PokéAPI](https://pokeapi.co/).
+- **Shuffle on Every Click:** Randomizes the card grid after every selection using the Fisher-Yates shuffle algorithm.
+- **Score Tracking:** Tracks both your **Current Score** and **Best Score** across rounds.
+- **Fresh Rounds on Reset:** Resets the game state and fetches a brand-new set of random Pokémon when starting a new round.
+- **Accessible Controls:** Each card is rendered as a native `<button>` element for keyboard navigation and click handling.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Built With
 
-## Expanding the ESLint configuration
+- **React** (Hooks: `useState`, `useEffect`, derived state)
+- **Vite**
+- **CSS3**
+- **PokéAPI**
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting Started
+
+### Prerequisites
+
+Make sure you have [Node.js](https://nodejs.org/) and `npm` installed.
+
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/<your-username>/<your-repo-name>.git
+   cd <your-repo-name>
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+4. Open the local URL shown in your terminal (usually `http://localhost:5173`).
+
+## What I Learned
+
+- Managing asynchronous API calls inside `useEffect` with cleanup flags to handle React Strict Mode safely.
+- Fetching multiple endpoints in parallel using `Promise.all`.
+- Lifting state up to coordinate game logic (scoring, shuffling, and resetting) from a single source of truth.
+- Avoiding redundant state by deriving values like the current score directly from existing state.
+- Updating arrays immutably in React so components re-render reliably.
+
+## Acknowledgements
+
+- [The Odin Project](https://www.theodinproject.com/) for the project specification.
+- [PokéAPI](https://pokeapi.co/) for the Pokémon data and sprites.

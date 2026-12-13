@@ -2,6 +2,8 @@
 
 A Pokémon-themed Memory Card game built with React and Vite as part of [The Odin Project](https://www.theodinproject.com/) React curriculum.
 
+Find it live here: [Game](https://top-memory-card-kk6k.netlify.app/).
+
 Test your memory by clicking on each Pokémon card **only once**. After every click, the cards shuffle into a new order. Clicking the same Pokémon twice resets your current score!
 
 ## Features
